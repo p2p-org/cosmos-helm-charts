@@ -1,8 +1,8 @@
 # Default owners
 *                     @p2p-org/cosmos
 
-# CI/CD workflows: cosmos + security review
-/.github/workflows/   @p2p-org/cosmos @security-p2p
+# CI/CD workflows
+/.github/workflows/   @p2p-org/cosmos
 
 # Changes to ownership itself
 /.github/CODEOWNERS   @p2p-org/cosmos
