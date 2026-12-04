@@ -1,0 +1,8 @@
+# Default owners
+*                     @p2p-org/cosmos
+
+# CI/CD workflows
+/.github/workflows/   @p2p-org/cosmos
+
+# Changes to ownership itself
+/.github/CODEOWNERS   @p2p-org/cosmos
